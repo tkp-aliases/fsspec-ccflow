@@ -1,0 +1,12 @@
+# Changes here will be overwritten by Copier
+_commit: c1fb811
+_src_path: https://github.com/python-project-templates/base.git
+add_docs: false
+add_extension: python
+add_wiki: false
+email: dev@1kbgz.com
+github: tkp-aliases
+project_description: Alias for ccflow-fsspec
+project_name: fsspec-ccflow
+python_version_primary: '3.11'
+team: the fsspec-ccflow authors
